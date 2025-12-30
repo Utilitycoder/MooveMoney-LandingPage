@@ -2,8 +2,9 @@
 
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
-import { Wallet, Menu, X, ChevronRight } from "lucide-react";
+import { Menu, X, ChevronRight } from "lucide-react";
 import { cn } from "@/lib/utils";
+import Image from "next/image";
 
 const NAV_LINKS = [
   { href: "#features", label: "Features" },
@@ -66,10 +67,15 @@ export function Navbar() {
             )}
           >
             {/* Logo */}
-            <a href="#" className="flex items-center gap-2.5 group pl-2 pr-3">
-              <div className="relative flex h-9 w-9 items-center justify-center rounded-full bg-linear-to-br from-primary to-primary/80 shadow-md transition-all duration-300 group-hover:scale-110 group-hover:shadow-primary/25 group-hover:shadow-lg">
-                <Wallet className="h-4.5 w-4.5 text-primary-foreground transition-transform duration-300 group-hover:scale-110" />
-              </div>
+            <a href="#" className="flex items-center gap-2.5 group pl-1 pr-3">
+              <Image
+                src="/logo.png"
+                alt="MooveMoney"
+                width={45}
+                height={45}
+                className="rounded-full object-cover"
+              />
+
               <span className="text-base font-bold tracking-tight hidden sm:inline">
                 MooveMoney
               </span>

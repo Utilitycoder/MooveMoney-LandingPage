@@ -1,17 +1,17 @@
-import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
-import { HeroDemo } from "@/components/hero-demo";
 import { Navbar } from "@/components/navbar";
+import { Button } from "@/components/ui/button";
+import { HeroDemo } from "@/components/hero-demo";
 import {
-  Wallet,
-  Shield,
   Zap,
+  Globe,
+  Shield,
+  Sparkles,
   TrendingUp,
   Smartphone,
   MessageSquare,
-  Globe,
-  Sparkles,
 } from "lucide-react";
+import Image from "next/image";
 
 export default function Home() {
   return (
@@ -122,7 +122,7 @@ export default function Home() {
                   <Sparkles className="h-4 w-4 text-green-500" />
                 </div>
                 <span className="text-sm">
-                  &quot;Send 50 USDC to Alice&quot;
+                  &quot;Send 50 MOVE to Alice&quot;
                 </span>
               </div>
               <div className="flex items-center gap-3 p-3 rounded-xl bg-muted/30 border border-border/50">
@@ -475,10 +475,15 @@ export default function Home() {
           <div className="grid gap-10 md:grid-cols-4">
             <div>
               <div className="mb-5 flex items-center gap-3">
-                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-linear-to-br from-primary to-primary/80 shadow-lg">
-                  <Wallet className="h-5 w-5 text-primary-foreground" />
-                </div>
-                <span className="text-lg font-bold tracking-tight">
+                <Image
+                  src="/logo.png"
+                  alt="MooveMoney"
+                  width={45}
+                  height={45}
+                  className="rounded-full object-cover"
+                />
+
+                <span className="text-base font-bold tracking-tight hidden sm:inline">
                   MooveMoney
                 </span>
               </div>
