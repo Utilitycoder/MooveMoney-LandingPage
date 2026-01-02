@@ -69,7 +69,7 @@ moove-money-landing-page/
 ├── lib/
 │   └── utils.ts         # Utility functions (cn helper)
 ├── public/              # Static assets
-└── styles/              # Additional stylesheets
+└── styles/              # Additional stylesheet
 ```
 
 ## 📜 Available Scripts
